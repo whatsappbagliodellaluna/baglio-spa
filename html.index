@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pacchetto Venerdì Relax & Spa</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #f6f6f6;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .box {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      color: #aa7e6f;
+    }
+
+    p {
+      margin: 1rem 0 2rem;
+    }
+
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 1rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .whatsapp-btn:hover {
+      background-color: #1ebe5d;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Pacchetto Venerdì Relax & Spa</h1>
+    <p>Scopri l'offerta con junior suite + percorso benessere a €65 a persona</p>
+    <a class="whatsapp-btn" href="https://wa.me/393450736557?text=salve%20ho%20visto%20pacchetto%20venerdi%20camera%20e%20spa%20a%2065%20euro%20a%20persona%20vorrei%20maggiori%20informazioni" target="_blank">
+      Scrivici su WhatsApp
+    </a>
+  </div>
+</body>
+</html>
